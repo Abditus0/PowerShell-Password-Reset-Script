@@ -10,7 +10,7 @@ You give it a CSV with a `Username` column. The script reads the file, tells you
 
 For each user, it generates a strong random password, runs the AD password reset, and forces a change at next login. Successes and failures both get written to a log file with a timestamp. If one user fails (account doesn't exist, locked, permission issue), the script logs the error and moves on. One bad row doesn't kill the whole batch.
 
-The generated passwords are never shown on screen or saved to disk. The admin running the script can't accidentally leak them, and there's no log file to worry about cleaning up later. Users will be locked out until they change their password at first login, which is on purpose. The point of the script is that the password is temporary by design.
+The generated passwords are never shown on screen or saved to disk. The admin running the script can't accidentally leak them, and there's no log file. Users will be locked out until they change their password at first login, which is on purpose. The point of the script is that the password is temporary by design.
 
 ## How a run looks
 
